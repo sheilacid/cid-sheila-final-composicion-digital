@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feria del 26/09 | Feria Itinerante Rawson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@1,700&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/tienda.css">
+</head>
+<body>
+
+<div class="tira-verde"></div>
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+    <div class="container site-nav-container">
+      <a class="navbar-brand" href="index.html" aria-label="Feria Itinerante Rawson, inicio"><img src="img/logo.jpg" alt="Feria Itinerante Rawson"></a>
+      <div class="d-flex align-items-center gap-2 order-lg-2">
+        <a class="nav-link cart-link" href="carrito.html" aria-label="Ver carrito">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span><span class="visually-hidden">Carrito</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+      </div>
+      <div class="collapse navbar-collapse order-lg-1" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="ferias.html">Ferias</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="novedades.html">Novedades</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item mobile-only-link"><a class="nav-link" href="compras.html">Mis compras</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div class="banner b-fecha">
+  <div class="fecha-info">
+    <div class="calendario">
+      <svg viewBox="0 0 140 150" role="img" aria-label="Calendario">
+        <g fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round">
+          <rect x="8" y="24" width="124" height="118" rx="14"/>
+          <line x1="8" y1="64" x2="132" y2="64"/>
+          <rect x="30" y="6" width="16" height="30" rx="7" fill="#2b4a63"/>
+          <rect x="94" y="6" width="16" height="30" rx="7" fill="#2b4a63"/>
+        </g>
+      </svg>
+      <span>26/09</span>
+    </div>
+    <div class="linea"></div>
+    <div class="datos">
+      <p><strong>De 11:30 a 18:00 hs.</strong></p>
+      <p><strong>Predio frente al Banco Nación</strong></p>
+      <p>San Martín y 25 de Mayo-Rawson</p>
+      <p class="grande">¡Te esperamos!</p>
+    </div>
+  </div>
+</div>
+
+<div class="llegar">
+  <div class="llegar-texto">
+    <svg class="pin" viewBox="0 0 100 300" aria-hidden="true"><polygon points="43,90 57,90 52,300 48,300" fill="#cfcfcf"/><circle cx="50" cy="52" r="48" fill="#E03A3A"/><ellipse cx="34" cy="34" rx="12" ry="18" fill="#fff" opacity=".18" transform="rotate(35 34 34)"/></svg>
+    <h2>Cómo llegar</h2>
+    <div class="medio">
+      <svg viewBox="0 0 40 44" aria-hidden="true"><rect x="4" y="2" width="32" height="34" rx="7" fill="#111"/><rect x="8" y="7" width="24" height="13" rx="2" fill="#fff"/><circle cx="11" cy="28" r="2.6" fill="#fff"/><circle cx="29" cy="28" r="2.6" fill="#fff"/><rect x="7" y="35" width="7" height="8" rx="2" fill="#111"/><rect x="26" y="35" width="7" height="8" rx="2" fill="#111"/></svg>
+      <ul>
+        <li>Línea 1 Urbano Ceferino</li>
+        <li>Transporte Bahía</li>
+        <li>Transporte 28 de Julio</li>
+        <li>Transporte Rawson</li>
+      </ul>
+    </div>
+    <div class="medio">
+      <svg viewBox="0 0 44 36" aria-hidden="true"><path d="M6 16 L10 6 Q11 4 14 4 H30 Q33 4 34 6 L38 16 Q42 17 42 21 V28 H2 V21 Q2 17 6 16Z" fill="#111"/><path d="M12 8 H32 L35 15 H9Z" fill="#fff"/><circle cx="11" cy="29" r="5" fill="#111" stroke="#fff" stroke-width="2"/><circle cx="33" cy="29" r="5" fill="#111" stroke="#fff" stroke-width="2"/></svg>
+      <span>Av. 25 de Mayo y Av. San Martín</span>
+    </div>
+  </div>
+  <div class="llegar-mapa">
+    <svg class="curva" viewBox="0 0 300 200" aria-hidden="true"><path d="M0 190 C90 200 120 130 190 110 S280 60 300 20" fill="none" stroke="#5E8C4A" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/></svg>
+    <iframe title="Mapa con la ubicación de la feria, en San Martín y 25 de Mayo, Rawson" src="https://www.google.com/maps?q=-43.300319,-65.098056&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <br><a href="https://maps.app.goo.gl/8AeL2cBBrcE3Lw9f6" target="_blank" rel="noopener">Ubicación</a>
+  </div>
+</div>
+
+<section class="fondo-rosa">
+  <div class="feriantes">
+    <h2>Feriantes</h2>
+    <div class="portraits"><img src="img/feriante-portraits.jpg" alt="Logo de Portraits"></div>
+    <img src="img/feriante-crush.jpg" alt="Logo de Crush Cookies">
+    <img src="img/feriante-blackcat.jpg" alt="Logo de Black Cat T-Shirt">
+    <img src="img/feriante-bug.jpg" alt="Logo de Bug Club">
+    <img src="img/feriante-amoca.jpg" alt="Logo de Amoca">
+    <img src="img/feriante-jaen.jpg" alt="Logo de Jaen Bakery">
+    <img src="img/feriante-titi.jpg" alt="Logo de Titi Crochet">
+  </div>
+  <div class="angosto centrado">
+    <p><strong>La Feria Itinerante</strong> es posible gracias a la participación de emprendedores locales que comparten su talento y esfuerzo. En este espacio encontrarás a los proyectos que forman parte de cada edición: sus logos, una breve descripción y el espíritu que los impulsa.<br>Es una vidriera abierta para conocer, apoyar y celebrar el trabajo de nuestra comunidad.</p>
+  </div>
+</section>
+
+<section class="fondo-lavanda">
+  <img class="banderines" src="img/banderines.jpg" alt="" role="presentation">
+  <div class="angosto centrado">
+    <h2>Quiero ser parte</h2>
+    <p>¿Tenés un emprendimiento y querés mostrarlo en la Feria Itinerante de Rawson? Este espacio es para vos. Completá el formulario de inscripción y reservá tu mesa en la próxima edición. Sumate a la comunidad de emprendedores locales y compartí tu trabajo con vecinos y visitantes.<br><strong>¡Tu proyecto también puede ser protagonista!</strong></p>
+    <h3 class="info-titulo">Información importante</h3>
+    <ol class="requisitos">
+      <li><span class="num">1</span><span class="caja">Contar con mesa, gazebo o stand.</span></li>
+      <li><span class="num">2</span><span class="caja">Inscripción general: $6.000 + 1 alimento no perecedero.</span></li>
+      <li><span class="num">3</span><span class="caja">La organización no realiza reembolsos por inasistencia.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="fondo-form">
+  <h2>Inscripción</h2>
+  <!-- El formulario abre WhatsApp con el mensaje escrito en el cuadro (funciona sin JavaScript) -->
+  <div class="form-fila">
+    <form action="https://wa.me/5492804593567" method="get" target="_blank">
+      <label for="datos">Completá tus datos y tocá Enviar. Se abre WhatsApp con tu mensaje.</label>
+      <textarea id="datos" name="text" required>Hola! Quiero inscribirme en la Feria Itinerante Rawson.
+Nombre y Apellido: 
+Nombre del emprendimiento: 
+Rubro: 
+Más información: </textarea>
+      <button class="enviar" type="submit">Enviar <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.300-.7.700-1 1.500-1 2.300 0 .8.4 1.700.9 2.400.1.100 1.600 2.500 3.900 3.500 2.300 1 2.300.7 2.700.6.5 0 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200-.1-.1-.2-.2-.5-.3z"/></svg></button>
+    </form>
+    <img class="puesto" src="img/puesto.jpg" alt="Ilustración de un puesto de feria">
+  </div>
+</section>
+
+<div class="tira-verde"></div>
+<footer>
+  <div class="pie-grid">
+    <div class="pie-logo"><img src="img/logo.jpg" alt="Logo de Feria Itinerante Rawson"></div>
+    <div class="pie-texto">
+      <p>Feria Itinerante Rawson - Emprendedores de nuestra ciudad 2026 </p>
+    </div>
+    <div class="redes">
+      <a href="https://www.facebook.com/profile.php?id=61582182661541&name=xhp_nt__fb__action__open_user" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11.5" fill="#fff"/><path fill="#494D97" d="M13.4 21v-7.6h2.5l.4-3h-2.9V8.5c0-.9.3-1.4 1.500-1.400h1.500V4.500c-.3 0-1.200-.1-2.200-.1-2.200 0-3.700 1.300-3.700 3.800v2.200H8v3h2.500V21z"/></svg></a>
+      <a href="https://www.instagram.com/feriaitineranterw/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="2.500" width="19" height="19" rx="5.500" fill="none" stroke="#fff" stroke-width="2.200"/><circle cx="12" cy="12" r="4.500" fill="none" stroke="#fff" stroke-width="2.200"/><circle cx="17.500" cy="6.500" r="1.300" fill="#fff"/></svg></a>
+      <a href="https://wa.me/5492804593567" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.300-.7.700-1 1.500-1 2.300 0 .8.4 1.700.9 2.400.1.100 1.600 2.500 3.900 3.500 2.300 1 2.300.7 2.700.6.5 0 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200-.1-.1-.2-.2-.5-.3z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<script src="js/carrito.js"></script>
+</body>
+</html>
